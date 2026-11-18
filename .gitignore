@@ -12,3 +12,6 @@ __pycache__/
 
 # Editor
 .vscode/
+
+# Datos grandes (>100MB, excede limite de GitHub)
+Examen_2do_parcial/nyc_taxi_examen.csv/
